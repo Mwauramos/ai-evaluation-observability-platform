@@ -1,0 +1,15 @@
+{
+  "csv": {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6.3&orderby=time-asc&limit=45&format=csv",
+    "sha256": "9fa4879c488a1944283e167bafeaf0c37db829899fcbe8ee29a9c8e873e44333",
+    "bytes": 8813
+  },
+  "quakeml": {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6.3&orderby=time-asc&limit=45&format=quakeml",
+    "sha256": "700177527d12f6034e318e79686f941e8eaba50ba211a803786d3782082625d4",
+    "bytes": 109432
+  },
+  "exclusions": {
+    "non_us_source": 1
+  }
+}

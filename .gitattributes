@@ -1,0 +1,3 @@
+# Preserve benchmark and published artifact bytes across checkouts.
+benchmarks/**/*.jsonl -text
+benchmarks/rag/*.json -text

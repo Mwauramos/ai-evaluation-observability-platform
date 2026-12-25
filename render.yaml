@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: zenik-ai-evaluation
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: EVAL_REPLAY
+        value: "1"
+      - key: PORT
+        value: "8080"

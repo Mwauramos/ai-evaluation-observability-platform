@@ -43,3 +43,7 @@ Open `http://127.0.0.1:8080/`. The init command imports historical evidence. Run
 - [Benchmark inventory](visuals/benchmarks.png), [paired comparison](visuals/compare.png), [RAG quality](visuals/quality.png), [USGS quality](visuals/quality-structured.png), [failures](visuals/failures.png), [traces](visuals/traces.png), [quality gates](visuals/gates.png), [mobile](visuals/overview-mobile.png)
 
 The public demonstration uses static replay. The optional judge and agent metrics are fixture-tested only.
+
+## Archived Kenyan research runs
+
+The [Kenyan evidence guide](docs/kenya-experimental.md) describes both actual frozen scopes, missed quality gates, and a separate local importer for the redacted evidence from those executions.

@@ -1,10 +1,10 @@
 # AI Evaluation & Observability Platform
 
+**[Open dashboard · read-only replay](https://mwauramos.github.io/zenik-ai/projects/ai-evaluation-observability-platform/demo/)** · [Case study](https://mwauramos.github.io/zenik-ai/projects/ai-evaluation-observability-platform/)
+
 Evaluate document RAG and structured extraction in one local workspace. The platform records metric denominators, redacted traces, benchmark digests, and regression-gate outcomes in SQLite. The dashboard has seven views covering benchmark inventory, comparisons, quality, failures, traces, and reports.
 
 ![Evaluation Lab overview with recorded runs and gate outcomes](visuals/overview.png)
-
-[Read-only evaluation dashboard](https://mwauramos.github.io/zenik-ai/projects/ai-evaluation-observability-platform/demo/) · [ZENIK.AI case study](https://mwauramos.github.io/zenik-ai/projects/ai-evaluation-observability-platform/)
 
 ## Verified results
 
